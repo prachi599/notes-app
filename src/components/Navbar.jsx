@@ -12,7 +12,7 @@ function Navbar() {
   };
 
   return (
-    <div className="bg-white border-b px-8 py-4 flex justify-between items-center">
+    <div className="fixed top-0 right-0 left-64 z-50 bg-white border-b px-8 py-4 flex justify-between items-center">
       <div className="font-bold text-lg">
         <span className="bg-blue-600 text-white px-2 py-1 rounded mr-2">
           My

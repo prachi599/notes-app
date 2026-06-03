@@ -19,7 +19,7 @@ function App() {
         <Route path="/" element={<Login />} />
         <Route path="/signup" element={<Signup />} />
 
-        {/* Private routes */}
+        {/* Private routes with Layout */}
         {isLoggedIn && (
           <Route element={<Layout />}>
             <Route path="/notes" element={<MyNotes />} />
